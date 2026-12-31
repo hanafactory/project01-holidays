@@ -1,0 +1,29 @@
+name: update-holidays
+on:
+  schedule:
+    - cron: '0 3 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update lastChecked monthly
+        run: |
+          python3 - <<'PY'
+          import json, glob, datetime
+          today = datetime.date.today().isoformat()
+          for p in glob.glob('holidays/**/*.json', recursive=True):
+              d = json.load(open(p))
+              d['lastChecked'] = today
+              json.dump(d, open(p, 'w'), ensure_ascii=False, indent=1)
+          PY
+      - name: Commit
+        run: |
+          git config user.name kkachi
+          git config user.email kkachi@local
+          git add -A
+          git diff --cached --quiet || git commit -m "monthly holiday check"
+          git push

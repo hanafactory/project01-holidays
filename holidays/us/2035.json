@@ -1,0 +1,56 @@
+{
+ "country": "US",
+ "year": 2035,
+ "lastChecked": "2026-12-31",
+ "note": "연방 공휴일 규칙 계산(주말 observed 포함). 주별 공휴일 미포함, 정확성 미확인.",
+ "holidays": [
+  {
+   "date": "2035-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2035-01-15",
+   "name": "Martin Luther King Jr. Day"
+  },
+  {
+   "date": "2035-02-19",
+   "name": "Presidents' Day"
+  },
+  {
+   "date": "2035-05-28",
+   "name": "Memorial Day"
+  },
+  {
+   "date": "2035-06-19",
+   "name": "Juneteenth"
+  },
+  {
+   "date": "2035-07-04",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2035-09-03",
+   "name": "Labor Day"
+  },
+  {
+   "date": "2035-10-08",
+   "name": "Columbus Day"
+  },
+  {
+   "date": "2035-11-11",
+   "name": "Veterans Day"
+  },
+  {
+   "date": "2035-11-12",
+   "name": "Veterans Day (observed)"
+  },
+  {
+   "date": "2035-11-22",
+   "name": "Thanksgiving"
+  },
+  {
+   "date": "2035-12-25",
+   "name": "Christmas Day"
+  }
+ ]
+}

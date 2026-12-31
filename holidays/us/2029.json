@@ -1,0 +1,56 @@
+{
+ "country": "US",
+ "year": 2029,
+ "lastChecked": "2026-12-31",
+ "note": "연방 공휴일 규칙 계산(주말 observed 포함). 주별 공휴일 미포함, 정확성 미확인.",
+ "holidays": [
+  {
+   "date": "2029-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2029-01-15",
+   "name": "Martin Luther King Jr. Day"
+  },
+  {
+   "date": "2029-02-19",
+   "name": "Presidents' Day"
+  },
+  {
+   "date": "2029-05-28",
+   "name": "Memorial Day"
+  },
+  {
+   "date": "2029-06-19",
+   "name": "Juneteenth"
+  },
+  {
+   "date": "2029-07-04",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2029-09-03",
+   "name": "Labor Day"
+  },
+  {
+   "date": "2029-10-08",
+   "name": "Columbus Day"
+  },
+  {
+   "date": "2029-11-11",
+   "name": "Veterans Day"
+  },
+  {
+   "date": "2029-11-12",
+   "name": "Veterans Day (observed)"
+  },
+  {
+   "date": "2029-11-22",
+   "name": "Thanksgiving"
+  },
+  {
+   "date": "2029-12-25",
+   "name": "Christmas Day"
+  }
+ ]
+}

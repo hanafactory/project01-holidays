@@ -1,0 +1,64 @@
+{
+ "country": "US",
+ "year": 2027,
+ "lastChecked": "2026-12-31",
+ "note": "연방 공휴일 규칙 계산(주말 observed 포함). 주별 공휴일 미포함, 정확성 미확인.",
+ "holidays": [
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  {
+   "date": "2027-01-18",
+   "name": "Martin Luther King Jr. Day"
+  },
+  {
+   "date": "2027-02-15",
+   "name": "Presidents' Day"
+  },
+  {
+   "date": "2027-05-31",
+   "name": "Memorial Day"
+  },
+  {
+   "date": "2027-06-18",
+   "name": "Juneteenth (observed)"
+  },
+  {
+   "date": "2027-06-19",
+   "name": "Juneteenth"
+  },
+  {
+   "date": "2027-07-04",
+   "name": "Independence Day"
+  },
+  {
+   "date": "2027-07-05",
+   "name": "Independence Day (observed)"
+  },
+  {
+   "date": "2027-09-06",
+   "name": "Labor Day"
+  },
+  {
+   "date": "2027-10-11",
+   "name": "Columbus Day"
+  },
+  {
+   "date": "2027-11-11",
+   "name": "Veterans Day"
+  },
+  {
+   "date": "2027-11-25",
+   "name": "Thanksgiving"
+  },
+  {
+   "date": "2027-12-24",
+   "name": "Christmas Day (observed)"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  }
+ ]
+}
