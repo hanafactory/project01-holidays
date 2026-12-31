@@ -10,20 +10,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Update lastChecked monthly
-        run: |
-          python3 - <<'PY'
-          import json, glob, datetime
-          today = datetime.date.today().isoformat()
-          for p in glob.glob('holidays/**/*.json', recursive=True):
-              d = json.load(open(p))
-              d['lastChecked'] = today
-              json.dump(d, open(p, 'w'), ensure_ascii=False, indent=1)
-          PY
-      - name: Commit
+      - name: Fetch holidays (KR API / JP Cabinet Office CSV / US rules)
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: python3 scripts/update_holidays.py
+      - name: Commit only when data actually changed
         run: |
           git config user.name kkachi
           git config user.email kkachi@local
           git add -A
-          git diff --cached --quiet || git commit -m "monthly holiday check"
-          git push
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "update holidays from official sources"
+            git push
+          fi

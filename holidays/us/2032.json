@@ -59,6 +59,10 @@
   {
    "date": "2032-12-25",
    "name": "Christmas Day"
+  },
+  {
+   "date": "2032-12-31",
+   "name": "New Year's Day (observed)"
   }
  ]
 }
