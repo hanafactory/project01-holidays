@@ -139,8 +139,11 @@ def main():
         return 1
     # Fetch/compute everything before writing anything.
     results = {}
+    # KR API only publishes near years; fetch current/next, keep far years.
+    this_year = datetime.date.today().year
     for y in YEARS:
-        results[("kr", y)] = kr_year(key, y)
+        if y <= this_year + 1:
+            results[("kr", y)] = kr_year(key, y)
     jp = jp_all()
     for y in YEARS:
         if y in jp:  # CSV only covers through next year; keep others as-is.
