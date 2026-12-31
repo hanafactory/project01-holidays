@@ -132,9 +132,9 @@ def us_year(year):
 
 
 def main():
-    key = os.environ.get("DATA_GO_KR_KEY", "").strip()
+    key = os.environ.get("HOLIDAY_API_KEY", "").strip()
     if not key:
-        print("::error::DATA_GO_KR_KEY secret is not set; "
+        print("::error::HOLIDAY_API_KEY secret is not set; "
               "existing files left untouched.", file=sys.stderr)
         return 1
     # Fetch/compute everything before writing anything.
