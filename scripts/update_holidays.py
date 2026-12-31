@@ -149,7 +149,7 @@ def main():
         if y in jp:  # CSV only covers through next year; keep others as-is.
             holidays = sorted(jp[y], key=lambda h: (h["date"], h["name"]))
             if len(holidays) < 10:
-                raise ValueError(f"JP {y}: only {len(holidays)} holidays")
+                continue  # CSV not yet published for this year; keep file
             results[("jp", y)] = {
                 "country": "JP", "year": y, "lastChecked": TODAY,
                 "note": "内閣府「国民の祝日」CSV(syukujitsu.csv).",
