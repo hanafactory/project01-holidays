@@ -2,7 +2,7 @@
  "country": "US",
  "year": 2030,
  "lastChecked": "2026-12-31",
- "note": "연방 공휴일 규칙 계산(주말 observed 포함). 주별 공휴일 미포함, 정확성 미확인.",
+ "note": "연방 공휴일 규칙 계산(주말 observed 포함). 주별 공휴일 미포함.",
  "holidays": [
   {
    "date": "2030-01-01",
