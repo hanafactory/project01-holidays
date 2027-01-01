@@ -1,7 +1,7 @@
 {
  "country": "US",
  "year": 2035,
- "lastChecked": "2026-12-31",
+ "lastChecked": "2027-01-01",
  "note": "연방 공휴일 규칙 계산(주말 observed 포함). 주별 공휴일 미포함.",
  "holidays": [
   {
